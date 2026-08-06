@@ -1,23 +1,16 @@
+const base = import.meta.env.BASE_URL;
+
 const projects = [
   {
     id: 1,
-
     featured: true,
-
     title: "Parking Management System",
-
     year: "2026",
-
     category: "Full Stack Web Application",
-
     status: "Completed",
-
     duration: "2 Months",
-
     role: "Full Stack Developer",
-
     team: "Individual",
-
     company: "Personal Project",
 
     description:
@@ -40,12 +33,12 @@ const projects = [
     demo: "",
 
     screenshots: [
-      "/projects/PMS/PMS1.png",
-      "/projects/PMS/PMS2.png",
-      "/projects/PMS/PMS3.png",
-      "/projects/PMS/PMS4.png",
-      "/projects/PMS/PMS5.png",
-      "/projects/PMS/PMS6.png",
+      `${base}projects/PMS/PMS1.png`,
+      `${base}projects/PMS/PMS2.png`,
+      `${base}projects/PMS/PMS3.png`,
+      `${base}projects/PMS/PMS4.png`,
+      `${base}projects/PMS/PMS5.png`,
+      `${base}projects/PMS/PMS6.png`,
     ],
   },
 
@@ -89,10 +82,10 @@ const projects = [
     demo: "",
 
     screenshots: [
-      "/projects/DSC/DSC1.png",
-      "/projects/DSC/DSC2.png",
-      "/projects/DSC/DSC3.png",
-      "/projects/DSC/DSC4.png",
+      `${base}projects/DSC/DSC1.png`,
+      `${base}projects/DSC/DSC2.png`,
+      `${base}projects/DSC/DSC3.png`,
+      `${base}projects/DSC/DSC4.png`,
     ],
   },
 
@@ -136,9 +129,9 @@ const projects = [
     demo: "",
 
     screenshots: [
-      "/projects/HMS/HMS1.png",
-      "/projects/HMS/HMS2.png",
-      "/projects/HMS/HMS3.png",
+      `${base}projects/HMS/HMS1.png`,
+      `${base}projects/HMS/HMS2.png`,
+      `${base}projects/HMS/HMS3.png`,
     ],
   },
 
@@ -182,7 +175,10 @@ const projects = [
 
     demo: "https://sathishkumarjavadev.github.io/Personal-portfolio/",
 
-    screenshots: ["/projects/PORTFOLIO/PF1.png", "/projects/PORTFOLIO/PF2.png"],
+    screenshots: [
+      `${base}projects/PORTFOLIO/PF1.png`,
+      `${base}projects/PORTFOLIO/PF2.png`,
+    ],
   },
 ];
 

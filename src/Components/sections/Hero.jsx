@@ -116,7 +116,7 @@ const Hero = () => {
             <div className="absolute inset-0 rounded-full bg-blue-600 blur-[80px] opacity-40" />
 
             <img
-              src="/profile.png"
+              src={`${import.meta.env.BASE_URL}profile.png`}
               alt="Profile"
               className="relative z-10 h-[450px] w-[450px] rounded-full border-4 border-cyan-400 object-cover shadow-2xl"
             />
