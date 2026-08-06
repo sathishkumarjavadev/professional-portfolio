@@ -2,6 +2,7 @@ import { useState } from "react";
 import { FaChevronLeft, FaChevronRight } from "react-icons/fa";
 
 const ProjectCarousel = ({ screenshots, title }) => {
+  console.log("Screenshots:", screenshots);
   const [current, setCurrent] = useState(0);
 
   const previousSlide = () => {
